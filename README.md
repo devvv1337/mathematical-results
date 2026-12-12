@@ -16,6 +16,7 @@
 | [G.-C. Lau, Conjecture 3.2](https://arxiv.org/pdf/2612.16288v1#page=13) | For equal leg length $a\ge 3$, spiders have local antimagic total chromatic number three whenever $k\ge 15\lceil a/2\rceil-5$. For even $a\ge 4$, the upper bound holds for every $k\ge 3$. | [PDF](arxiv/2612.16288/conjecture-3.2/proof.pdf) | — | 2026-12-12 |
 | [J. Nadeau, Conjecture 5](https://github.com/nadeaujonny/partitions-parity-bias/blob/d60950fb1165dd9cc92bcc5f04de27d59863e574/nb-kemeny-note/nb-kemeny.pdf#page=2) | For cyclomatic number $c\ge4$ and $n+c-1\ge\max\{5200c,45c^{3/2}\}$, the balanced spaced dumbbell uniquely maximizes the directed-edge nonbacktracking Kemeny constant. We give the exact value. | [PDF](arxiv/2612.12817/fixed-cyclomatic/proof.pdf) | — | 2026-12-12 |
 | [S. Trybuła, (1)](https://doi.org/10.4064/am-8-2-143-156) · [Vuksanovic & Hildebrand, §6](https://arxiv.org/pdf/2012.05198v3#page=20) | We characterize cyclic probability vectors in $O(n^2)$ arithmetic operations. Their volume satisfies $1-p_n\sim 2^{1-n}$, so the proposed exponential rate is $\log 2$. | [PDF](arxiv/2012.05198/cyclic-probabilities/proof.pdf) | — | 2026-12-12 |
+| [Breen et al., p. 20](https://arxiv.org/pdf/2203.12049#page=20) · Kemeny constants on directed edges | On every sufficiently large connected simple graph of minimum degree at least two other than a cycle, $K_{\rm s}-K_{\rm nb}\ge c\sum_{uv\in E}1/(d_ud_v)$ for an absolute $c>0$. Both walks use directed edges as states. | [PDF](arxiv/2203.12049/edge-comparison/proof.pdf) | — | 2026-12-12 |
 
 ## Related results
 

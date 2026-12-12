@@ -14,6 +14,7 @@
 | [Q. Din, Open Problem 1](https://match.pmf.kg.ac.rs/electronic_versions/Match97/n2/match97n2_561-588.pdf#page=25) | A four-hexagon zigzag beats the linear acene. The minimum resonance-weighted Kirchhoff index on the hexagonal lattice grows as Θ(h⁵ᐟ²). | [PDF](match/97-2-561/minimum/proof.pdf) | — | 2026-12-12 |
 | [Silva, Nicodemos, Ponciano & Dantas, Conjecture 3](https://match.pmf.kg.ac.rs/electronic_versions/Match96/n2/match96n2_669-691.pdf#page=22) | The diameter formula fails for infinitely many icosahedral fullerenes. For parameters (4, 7) it predicts either 53 or 55, while the actual diameter is 52. | [PDF](match/96-2-669/proof.pdf) | — | 2026-12-12 |
 | [G.-C. Lau, Conjecture 3.2](https://arxiv.org/pdf/2612.16288v1#page=13) | For equal leg length $a\ge 3$, spiders have local antimagic total chromatic number three whenever $k\ge 15\lceil a/2\rceil-5$. For even $a\ge 4$, the upper bound holds for every $k\ge 3$. | [PDF](arxiv/2612.16288/conjecture-3.2/proof.pdf) | — | 2026-12-12 |
+| [J. Nadeau, Conjecture 5](https://github.com/nadeaujonny/partitions-parity-bias/blob/d60950fb1165dd9cc92bcc5f04de27d59863e574/nb-kemeny-note/nb-kemeny.pdf#page=2) | For cyclomatic number $c\ge4$ and $n+c-1\ge\max\{5200c,45c^{3/2}\}$, the balanced spaced dumbbell uniquely maximizes the directed-edge nonbacktracking Kemeny constant. We give the exact value. | [PDF](arxiv/2612.12817/fixed-cyclomatic/proof.pdf) | — | 2026-12-12 |
 
 ## Related results
 

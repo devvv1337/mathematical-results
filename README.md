@@ -7,6 +7,7 @@
 | [OEIS A202674](https://oeis.org/A202674) · P. Bala | The row polynomials of the odd-number self-fusion matrix have all zeros on the unit circle. The only possible multiple zero is −1. | [PDF](oeis/A202674/proof.pdf) | — | 2026-12-12 |
 | [K. Izzi, §4](https://doi.org/10.5281/zenodo.24646571) | Spiders of forks cannot maximize the signless Laplacian to degree-ratio Sombor quotient for n ≥ 1601. We determine the asymptotic maximum over all trees. | [PDF](zenodo/24646571/proof.pdf) | — | 2026-12-12 |
 | [OEIS A398180](https://oeis.org/A398180) · M. Granvik | Five identities for the triangle, with the index shift corrected for the row sums. | [PDF](oeis/A398180/proof.pdf) | [Lean](oeis/A398180/Granvik.lean) | 2026-12-12 |
+| [Ding, Zuo & Jahanbani, Conjectures 1 and 3](https://doi.org/10.46793/match.98-1.46726) | We determine the extremal triplet Sombor indices for unicyclic graphs and the unique minimizing trees at prescribed maximum degree. | [PDF](match/98-1-457/proof.pdf) | — | 2026-12-12 |
 
 ## Related results
 

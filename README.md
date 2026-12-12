@@ -9,6 +9,7 @@
 | [OEIS A398180](https://oeis.org/A398180) · M. Granvik | Five identities for the triangle, with the index shift corrected for the row sums. | [PDF](oeis/A398180/proof.pdf) | [Lean](oeis/A398180/Granvik.lean) | 2026-12-12 |
 | [Ding, Zuo & Jahanbani, Conjectures 1 and 3](https://doi.org/10.46793/match.98-1.46726) | We determine the extremal triplet Sombor indices for unicyclic graphs and the unique minimizing trees at prescribed maximum degree. | [PDF](match/98-1-457/proof.pdf) | — | 2026-12-12 |
 | [P. M. King, §6.3](https://doi.org/10.46793/match.98-1.24526) · [N. O. Gowda, §4](https://doi.org/10.5281/zenodo.24755761) | The cyclomatic lower bound fails. We give an exact distance formula and show that the maximum squared threshold distance of trees is $n^{3/2}/3+O(n)$. | [PDF](match/98-1-149/proof.pdf) | — | 2026-12-12 |
+| [G.-C. Lau, Conjecture 3.3](https://arxiv.org/pdf/2612.16288v1#page=13) | Infinitely many tripartite graphs admit a three-weight local antimagic total labeling with the prescribed numbers of components and leaves and prescribed cycle rank. | [PDF](arxiv/2612.16288/conjecture-3.3/proof.pdf) | — | 2026-12-12 |
 
 ## Related results
 

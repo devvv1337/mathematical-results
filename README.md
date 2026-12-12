@@ -13,6 +13,7 @@
 | [Contracter, Conjecture B](https://math.stackexchange.com/q/5158273) | A legal 26-move domino play contains a filled 5 × 5 square. The occupied set also includes cells outside that square. | [PDF](mathse/5158273/proof.pdf) | [Lean](mathse/5158273/Domino.lean) | 2026-12-12 |
 | [Q. Din, Open Problem 1](https://match.pmf.kg.ac.rs/electronic_versions/Match97/n2/match97n2_561-588.pdf#page=25) | A four-hexagon zigzag beats the linear acene. The minimum resonance-weighted Kirchhoff index on the hexagonal lattice grows as Θ(h⁵ᐟ²). | [PDF](match/97-2-561/minimum/proof.pdf) | — | 2026-12-12 |
 | [Silva, Nicodemos, Ponciano & Dantas, Conjecture 3](https://match.pmf.kg.ac.rs/electronic_versions/Match96/n2/match96n2_669-691.pdf#page=22) | The diameter formula fails for infinitely many icosahedral fullerenes. For parameters (4, 7) it predicts either 53 or 55, while the actual diameter is 52. | [PDF](match/96-2-669/proof.pdf) | — | 2026-12-12 |
+| [G.-C. Lau, Conjecture 3.2](https://arxiv.org/pdf/2612.16288v1#page=13) | For equal leg length $a\ge 3$, spiders have local antimagic total chromatic number three whenever $k\ge 15\lceil a/2\rceil-5$. For even $a\ge 4$, the upper bound holds for every $k\ge 3$. | [PDF](arxiv/2612.16288/conjecture-3.2/proof.pdf) | — | 2026-12-12 |
 
 ## Related results
 

@@ -20,3 +20,4 @@
 | --- | --- | --- | --- | --- |
 | [Erdős #708](https://www.erdosproblems.com/708) · General inputs | $g(n) \le 2n-\lfloor n^{1/32}\rfloor$ for all sufficiently large $n$, using [DenisUkranian, Lemma 5](https://github.com/DenisUkranian/erdos-708-research/tree/312cc19f871f36a9d379fa8df360a399ad61457c/research/integral_bound_2026_12_12). | [Preprint](erdos-708/power-saving/proof.pdf) | — | 2026-12-12 |
 | [Erdős #708](https://www.erdosproblems.com/708) · Prime inputs | The worst-case ratio between the integral and capped fractional cover numbers is Θ(log n). | [PDF](erdos-708/prime-gap/proof.pdf) | — | 2026-12-12 |
+| [Q. Din, §8(1)](https://match.pmf.kg.ac.rs/electronic_versions/Match97/n2/match97n2_561-588.pdf#page=26) | For all sufficiently large $h$, the unique maximizer of the resonance-weighted Kirchhoff index has three balanced straight arms. The maximum is $32h^5/243+O(h^4)$. | [PDF](match/97-2-561/maximum/proof.pdf) | — | 2026-12-12 |

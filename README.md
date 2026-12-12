@@ -1,5 +1,13 @@
 # Mathematical Results
 
+## Conjectures
+
+| Source | Result | Proof | Lean 4 | Published |
+| --- | --- | --- | --- | --- |
+| [OEIS A202674](https://oeis.org/A202674) · P. Bala | The row polynomials of the odd-number self-fusion matrix have all zeros on the unit circle. The only possible multiple zero is −1. | [PDF](oeis/A202674/proof.pdf) | — | 2026-12-12 |
+
+## Related results
+
 | Problem | Result | Proof | Lean 4 | Published |
 | --- | --- | --- | --- | --- |
 | [Erdős #708](https://www.erdosproblems.com/708) · General inputs | $g(n) \le 2n-\lfloor n^{1/32}\rfloor$ for all sufficiently large $n$, using [DenisUkranian, Lemma 5](https://github.com/DenisUkranian/erdos-708-research/tree/312cc19f871f36a9d379fa8df360a399ad61457c/research/integral_bound_2026_12_12). | [Preprint](erdos-708/power-saving/proof.pdf) | — | 2026-12-12 |

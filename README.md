@@ -5,6 +5,7 @@
 | Source | Result | Proof | Lean 4 | Published |
 | --- | --- | --- | --- | --- |
 | [OEIS A202674](https://oeis.org/A202674) · P. Bala | The row polynomials of the odd-number self-fusion matrix have all zeros on the unit circle. The only possible multiple zero is −1. | [PDF](oeis/A202674/proof.pdf) | — | 2026-12-12 |
+| [K. Izzi, §4](https://doi.org/10.5281/zenodo.24646571) | Spiders of forks cannot maximize the signless Laplacian to degree-ratio Sombor quotient for n ≥ 1601. We determine the asymptotic maximum over all trees. | [PDF](zenodo/24646571/proof.pdf) | — | 2026-12-12 |
 
 ## Related results
 
